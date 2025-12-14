@@ -1,0 +1,32 @@
+//style.css
+
+body {
+  font-family: Arial;
+  background-color:#BBD2E1;	
+  margin: 20px;
+}
+
+h1, h2 {
+  color: #2c3e50;
+}
+
+section {
+  border: 1px solid;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background-color:#EDEDED;
+  opacity: 0.95;
+}
+
+img {
+  border-radius: 10px;
+  width: 100%;
+  max-width: 600px;
+}
+
+#monitorizare generala img {
+  display: none;          
+  width: 300px;
+  border-radius: 10px;
+}
